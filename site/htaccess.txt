@@ -1,3 +1,5 @@
+RedirectMatch 302 "^/delivery/area-do-aluno/checkout\.php" "https://pay.hotmart.com/G109182328O"
+RedirectMatch 301 "^/delivery/area-do-aluno(/.*)?$" "https://homeromeyer.com/delivery/"
 RedirectMatch 301 "^/delivery/(kiwify)(/.*)?$" "https://homeromeyer.com/delivery/"
 RedirectMatch 301 "^/delivery/(index-novo|index-before-free-preview)\.html$" "https://homeromeyer.com/delivery/"
 RedirectMatch 301 "^/delivery/termos-novo\.html$" "https://homeromeyer.com/delivery/termos-de-compra/"
