@@ -1,0 +1,6 @@
+RedirectMatch 302 "^/delivery/(artigos|kiwify)(/.*)?$" "https://homeromeyer.com/delivery/"
+<IfModule mod_headers.c>
+<FilesMatch "\.html$">
+Header set Cache-Control "no-cache"
+</FilesMatch>
+</IfModule>
