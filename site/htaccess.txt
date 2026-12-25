@@ -1,4 +1,7 @@
-RedirectMatch 302 "^/delivery/(artigos|kiwify)(/.*)?$" "https://homeromeyer.com/delivery/"
+RedirectMatch 301 "^/delivery/(kiwify)(/.*)?$" "https://homeromeyer.com/delivery/"
+RedirectMatch 301 "^/delivery/(index-novo|index-before-free-preview)\.html$" "https://homeromeyer.com/delivery/"
+RedirectMatch 301 "^/delivery/termos-novo\.html$" "https://homeromeyer.com/delivery/termos-de-compra/"
+RedirectMatch 301 "^/delivery/privacidade-novo\.html$" "https://homeromeyer.com/delivery/politica-de-privacidade/"
 <IfModule mod_headers.c>
 <FilesMatch "\.html$">
 Header set Cache-Control "no-cache"
