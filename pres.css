@@ -26,8 +26,8 @@
 .pres-fecha{flex:none;display:grid;place-items:center;width:42px;height:42px;padding:0;border-radius:50%;background:#f26835;color:#191719;transition:background .25s}
 .pres-fecha:hover{background:#ffd24a}.pres-view button:focus-visible{outline:3px solid #ffd24a;outline-offset:2px}
 .pres-view svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-.pres-folha{margin:clamp(76px,9vh,104px) auto 0;box-shadow:0 30px 90px #0009;background:#191719;overflow:hidden;border-radius:clamp(0px,1.2vw,18px)}
-.pres-folha img{display:block;width:100%;height:auto}
+.pres-folha{margin:clamp(76px,9vh,104px) auto 0;box-shadow:0 30px 90px #0009;background:#000;overflow:hidden;border-radius:clamp(0px,1.2vw,18px)}
+.pres-folha img{display:block;width:100%;height:auto}.pres-folha img+img{margin-top:clamp(3px,.45vw,6px)}
 .pres-view[open] .pres-folha{animation:pres-sobe .7s cubic-bezier(.2,.8,.2,1) both}@keyframes pres-sobe{from{transform:translateY(16vh);opacity:0}}
 .pres-prox{display:flex;width:max-content;max-width:calc(100% - 36px);margin:clamp(44px,7vh,80px) auto clamp(60px,9vh,100px);align-items:center;gap:14px;padding:15px 26px 16px;border-radius:99px;background:#191719;color:#f3f0ec;font-weight:700;font-size:17px;text-align:left}.pres-prox:hover{background:#f26835;color:#191719}.pres-prox svg{flex:none}
 @media(max-width:760px){.pres-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 16px}.pres-grid li{grid-column:span 1}.pres-grid li:nth-child(-n+2){grid-column:1/-1}
